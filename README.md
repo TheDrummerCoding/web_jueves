@@ -1,4 +1,4 @@
-# Nombre del Proyecto
+# PAGINA WEB DE PRUBA CLASE JUEVES
 
 Breve descripción de qué hace el proyecto, qué problema resuelve y para quién está pensado.
 
